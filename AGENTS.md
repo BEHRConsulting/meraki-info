@@ -1,3 +1,5 @@
+# meraki-info — project context
+
 <!-- AGENTS-CORE:BEGIN v1 -->
 <!-- Shared rules, carried as a replaceable block. Do not edit inside these markers: an
      update replaces everything between them. Repo-specific content goes BELOW the END
@@ -25,7 +27,7 @@ Keep these, in this order, and say so plainly when one does not apply yet:
 4. **Conventions** — language level, style, dependency policy, anything a change would
    otherwise get wrong and only discover in review.
 5. **Guardrails** — the things that cost money, touch production, or cannot be undone. Each
-   one with the reason, because a rule without a reason gets optimised away.
+   one with the reason, because a rule without a reason gets optimized away.
 
 ## Bookkeeping
 
@@ -91,7 +93,8 @@ make build-all                # cross-compile: linux/amd64+arm64, windows/amd64,
 
 `golangci-lint run ./...` works but the repo has **no** `.golangci.yml`, so it runs the default
 linters; on 2026-10-16 that reported 22 `errcheck` findings, all pre-existing (unchecked
-`fmt.Fprint*`, `Close`, `w.Write`, and `os.Setenv`/`os.Remove` in tests). Treat it as advisory until a config is chosen.
+`fmt.Fprint*`, `Close`, `w.Write`, and `os.Setenv`/`os.Remove` in tests). Treat it as advisory until
+a config is chosen.
 
 PowerShell (Windows, or `pwsh` on macOS): `.\make.ps1 help`, `.\make.ps1 test`,
 `.\build.ps1 -Help`. `Get-Help .\make.ps1 -Full` shows the comment-based help.
