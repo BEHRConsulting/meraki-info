@@ -36,7 +36,7 @@ what was done, what shipped and what exists.
 ### Prerequisites
 - Go 1.24.2 or later (the `go` line in `go.mod`)
 - Meraki Dashboard API access
-- **Windows**: PowerShell 5.1+ (built-in with Windows 10/11)
+- **Windows**: PowerShell 7.1+ (built-in with Windows 10/11)
 - **Cross-platform**: make (optional, for traditional Makefile usage)
 
 ### Build from Source
